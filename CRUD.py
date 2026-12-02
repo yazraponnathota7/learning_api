@@ -97,4 +97,8 @@ def delete_product(product_id: int):
     return {
         "message": "successfully deleted",
         "product": delete_item
+        
     }
+    
+    
+    print("yazra")
