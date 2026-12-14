@@ -1,0 +1,18 @@
+#python cache
+__pycache__/
+*.pyc
+*.pyo
+
+#python virtual environments
+.venv/
+venv/
+
+
+
+
+
+#Environment variables and secrets
+.environments
+
+#IDE files
+.vscode/

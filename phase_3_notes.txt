@@ -1,0 +1,15 @@
+                                                          --DATABASE INTEGRAION--
+                                                    
+ Phase 3 roadmap
+ 
+ -why darabsed?
+ -SQL and database fundaments.
+ -postgreSQL installation and setup.
+ -connect fastAPI to PostgreSQL.
+ -databse tabled and models.
+ -persistent CRUD operations.
+ -database errors and code organization.
+
+
+                                                          
+                                                         
